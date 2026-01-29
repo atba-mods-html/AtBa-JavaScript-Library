@@ -1,0 +1,8 @@
+body{
+  background:#ff0000;
+  font-family:"AtBa İcon"
+}
+@font-face{
+  src:url("https://www.atba.com/icon.ttf");
+  font-family:"AtBa İcon";
+}
